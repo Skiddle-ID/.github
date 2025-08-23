@@ -23,7 +23,7 @@ Here are some of the highlighted projects:
 *   **Trends-Keyword**: Scrape Trends Keyword from Google (frequently updated)
 *   **domainchecker**: A Fast Domain Block Checker /w Hono & Cloudflare Workers
 
-Check out the [Repositories](https://github.com/Skiddle-ID?tab=repositories) for a full list of projects.
+Check out the [Repositories](https://github.com/orgs/Skiddle-ID/repositories) for a full list of projects.
 
 ## Contact
 
