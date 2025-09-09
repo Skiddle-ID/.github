@@ -31,7 +31,7 @@ Check out the [Repositories](https://github.com/orgs/Skiddle-ID/repositories) fo
 
 ## Connect
 
-*   [Bluesky](https://bsky.app/profile/skiddle.id)
+*   [Bluesky](https://bsky.app/profile/skiddle.blue)
 *   [GitHub](https://github.com/Skiddle-ID)
 *   [Medium](https://medium.com/@arcestia)
 *   [Facebook](https://www.facebook.com/skiddle.id)
