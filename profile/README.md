@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Skiddle-ID/.github/main/logo.png" alt="Scarlet Foundry Logo" width="200px" height="auto">
+  <img src="https://raw.githubusercontent.com/Skiddle-ID/.github/main/logo-dark.png" alt="Skiddle Logo" width="200px" height="auto">
 </p>
 
 # Skiddle-ID
